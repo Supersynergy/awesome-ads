@@ -6,9 +6,9 @@
 
 Advertising tools, agent skills, ad libraries and measurement resources — the complete collection is listed on this page.
 
-**545 resources · 123 repositories · 369 skills · 18 advertising platforms**
+**546 resources · 123 repositories · 369 skills · 18 advertising platforms**
 
-[Repositories (114)](#repositories) · [Awesome lists (9)](#awesome-lists) · [Agent skills (369)](#agent-skills) · [Official documentation (21)](#official-documentation) · [Ad libraries and competitor research (7)](#ad-libraries-and-competitor-research) · [YouTube references (18)](#youtube-references) · [Research tools (7)](#research-tools)
+[Repositories (114)](#repositories) · [Awesome lists (9)](#awesome-lists) · [Agent skills (369)](#agent-skills) · [Official documentation (21)](#official-documentation) · [Ad libraries and competitor research (7)](#ad-libraries-and-competitor-research) · [YouTube references (18)](#youtube-references) · [Research tools (8)](#research-tools)
 
 [Deutsch](Languages/README.de.md) · [Searchable offline catalog](docs/catalog/index.html) · [JSON](docs/data/registry.json) · [CSV](docs/data/registry.csv)
 
@@ -633,6 +633,7 @@ Search samples and metadata, not a trend ranking or a transcript review.
 - [Metacode](docs/evidence/research-manifest.json#metacode): Recherchekanal für öffentliche Quellen; kein Werbekonto-Optimizer. *Übergreifend.* <!-- entry:tool-9736b41744ed9ba6 -->
 - [YouTube-Recherche](https://github.com/yt-dlp/yt-dlp): Recherchekanal für öffentliche Quellen; kein Werbekonto-Optimizer. *Übergreifend.* <!-- entry:tool-aa58a05a5b523ae8 -->
 - [Google Ads read-only workflow · separate companion](https://developers.google.com/google-ads/api/docs/start): Reference to the Google Ads workflow used by the maintainer; the account assistant is maintained separately. *Google Ads.* <!-- entry:googleadsskill-core -->
+- [AI UGC video production cost comparison](https://www.nolyn.ai/case-studies/ai-ugc-video-cost): Compare the modeled cost of a short product ad across video tools before setting a test budget. *TikTok Ads.* <!-- entry:research-ugc-video-render-cost -->
 
 ## Method, licenses and contributions
 

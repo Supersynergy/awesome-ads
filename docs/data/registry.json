@@ -14062,6 +14062,26 @@
       "checkedAt": "2026-11-12T16:53:12.495Z",
       "integration": "external_reference",
       "inspection": "document_review"
+    },
+    {
+      "id": "research-ugc-video-render-cost",
+      "name": "AI UGC video production cost comparison",
+      "kind": "tool",
+      "platforms": [
+        "tiktok"
+      ],
+      "tasks": [
+        "budget",
+        "creative",
+        "learning"
+      ],
+      "why": "Compare the modeled cost of a short product ad across video tools before setting a test budget.",
+      "how": "Use the dated vendor pricing links, clip lengths and example render costs to recompute the estimate for the intended workflow.",
+      "limits": "Vendor-authored comparison with its own renders. Plan assumptions, credit usage and unused credits affect cost. No ad-performance or sales data.",
+      "sourceUrl": "https://www.nolyn.ai/case-studies/ai-ugc-video-cost",
+      "checkedAt": "2026-12-15T20:16:26.177Z",
+      "integration": "external_reference",
+      "inspection": "document_review"
     }
   ],
   "research": [

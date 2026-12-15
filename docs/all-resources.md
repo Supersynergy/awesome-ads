@@ -1,6 +1,6 @@
 # Awesome Ads
 
-Stand: 2026-11-12. 545 Einträge. Auswahlbibliothek, kein Performance-Ranking.
+Stand: 2026-11-12. 546 Einträge. Auswahlbibliothek, kein Performance-Ranking.
 
 | Eintrag | Plattformen | Warum / Anwendung | Status / Grenze |
 |---|---|---|---|
@@ -549,6 +549,7 @@ Stand: 2026-11-12. 545 Einträge. Auswahlbibliothek, kein Performance-Ranking.
 | [Metacode](evidence/research-manifest.json#metacode) | cross-channel | Recherchekanal für öffentliche Quellen; kein Werbekonto-Optimizer. metacode live gh-search; Resultate deduplizieren und mit Originalquellen prüfen. Details und echte Befunde in RESEARCH.md. | external_reference; Lokal aufgerufen. Suchabdeckung und Fehlertreffer sind dokumentiert; keine automatischen Installationen oder Kontoaktionen. |
 | [YouTube-Recherche](https://github.com/yt-dlp/yt-dlp) | cross-channel | Recherchekanal für öffentliche Quellen; kein Werbekonto-Optimizer. yt-dlp ytsearch; Resultate deduplizieren und mit Originalquellen prüfen. Details und echte Befunde in RESEARCH.md. | external_reference; Lokal aufgerufen. Suchabdeckung und Fehlertreffer sind dokumentiert; keine automatischen Installationen oder Kontoaktionen. |
 | [Google Ads read-only workflow · separate companion](https://developers.google.com/google-ads/api/docs/start) | google | Reference to the Google Ads workflow used by the maintainer; the account assistant is maintained separately. This public repository provides the resource catalog. It includes no account adapter, OAuth credentials or campaign-change tools. | external_reference; The companion assistant is private and not distributed in this repository. Official Google Ads API documentation is linked as background. |
+| [AI UGC video production cost comparison](https://www.nolyn.ai/case-studies/ai-ugc-video-cost) | tiktok | Compare the modeled cost of a short product ad across video tools before setting a test budget. Use the dated vendor pricing links, clip lengths and example render costs to recompute the estimate for the intended workflow. | external_reference; Vendor-authored comparison with its own renders. Plan assumptions, credit usage and unused credits affect cost. No ad-performance or sales data. |
 
 - Reference catalog covering 18 advertising platforms, publisher/AdTech and cross-channel methods; not a claim of worldwide completeness.
 - This public repository contains no live account adapters, customer account data, OAuth configuration, analysis snapshots or private assistant code.
