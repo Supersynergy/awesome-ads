@@ -6,9 +6,9 @@
 
 Werbetools, Agent-Skills, Anzeigenbibliotheken und Messverfahren. Die vollständige Sammlung steht direkt auf dieser Seite.
 
-**545 resources · 123 repositories · 369 skills · 18 advertising platforms**
+**546 resources · 123 repositories · 369 skills · 18 advertising platforms**
 
-[Repositories (114)](#repositories) · [Awesome lists (9)](#awesome-listen) · [Agent skills (369)](#agent-skills) · [Official documentation (21)](#offizielle-dokumentation) · [Ad libraries and competitor research (7)](#anzeigenbibliotheken-und-mitbewerberanalyse) · [YouTube references (18)](#youtube-quellen) · [Research tools (7)](#recherchewerkzeuge)
+[Repositories (114)](#repositories) · [Awesome lists (9)](#awesome-listen) · [Agent skills (369)](#agent-skills) · [Official documentation (21)](#offizielle-dokumentation) · [Ad libraries and competitor research (7)](#anzeigenbibliotheken-und-mitbewerberanalyse) · [YouTube references (18)](#youtube-quellen) · [Research tools (8)](#recherchewerkzeuge)
 
 [English](../README.md) · [Searchable offline catalog](../docs/catalog/index.html) · [JSON](../docs/data/registry.json) · [CSV](../docs/data/registry.csv)
 
@@ -633,6 +633,7 @@ Search samples and metadata, not a trend ranking or a transcript review.
 - [Metacode](../docs/evidence/research-manifest.json#metacode): Recherchekanal für öffentliche Quellen; kein Werbekonto-Optimizer. *Übergreifend.* <!-- entry:tool-9736b41744ed9ba6 -->
 - [YouTube-Recherche](https://github.com/yt-dlp/yt-dlp): Recherchekanal für öffentliche Quellen; kein Werbekonto-Optimizer. *Übergreifend.* <!-- entry:tool-aa58a05a5b523ae8 -->
 - [Google Ads read-only workflow · separate companion](https://developers.google.com/google-ads/api/docs/start): Reference to the Google Ads workflow used by the maintainer; the account assistant is maintained separately. *Google Ads.* <!-- entry:googleadsskill-core -->
+- [AI UGC video production cost comparison](https://www.nolyn.ai/case-studies/ai-ugc-video-cost): Compare the modeled cost of a short product ad across video tools before setting a test budget. *TikTok Ads.* <!-- entry:research-ugc-video-render-cost -->
 
 ## Methode, Lizenzen und Beiträge
 
