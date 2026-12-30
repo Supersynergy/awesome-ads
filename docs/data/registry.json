@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-12",
+  "asOf": "2026-12-30",
   "platforms": [
     {
       "id": "google",
@@ -14060,6 +14060,26 @@
       "limits": "The companion assistant is private and not distributed in this repository. Official Google Ads API documentation is linked as background.",
       "sourceUrl": "https://developers.google.com/google-ads/api/docs/start",
       "checkedAt": "2026-11-12T16:53:12.495Z",
+      "integration": "external_reference",
+      "inspection": "document_review"
+    },
+    {
+      "id": "tool-querylatch",
+      "name": "QueryLatch",
+      "kind": "tool",
+      "platforms": [
+        "google"
+      ],
+      "tasks": [
+        "audit",
+        "learning"
+      ],
+      "why": "Compares broad, phrase and exact negative keyword matches for up to 50 Google Ads Search queries in a browser.",
+      "how": "Compare jobs with job on the three sample searches. Check which repair and recruitment searches change, then download the CSV.",
+      "limits": "Simulates exclusions without account access or auction data. The sample needs no login. Full custom results on the hosted site require an email. Paid editions are separate.",
+      "sourceUrl": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?example=jobs&src=github&t=checker",
+      "checkedAt": "2026-12-30T23:08:18.000Z",
+      "contentCheckedAt": "2026-12-30T23:08:18.000Z",
       "integration": "external_reference",
       "inspection": "document_review"
     }

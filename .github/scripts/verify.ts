@@ -21,7 +21,7 @@ for(const e of data.entries){
   assert(createHash('sha256').update(readFileSync(path)).digest('hex')===e.sha256,'skill hash mismatch: '+e.id);bundled++;
  }
 }
-assert(data.entries.length===545&&bundled===366,'catalog or bundled skill loss');
+assert(data.entries.length===546&&bundled===366,'catalog or bundled skill loss');
 const index=JSON.parse(readFileSync(join(root,'docs/evidence/skill-index.json'),'utf8')) as Array<{localFile?:string;sha256?:string}>;
 for(const e of index)if(e.localFile)assert(e.localFile.startsWith('docs/vendor/')&&existsSync(resolve(root,e.localFile))&&createHash('sha256').update(readFileSync(resolve(root,e.localFile))).digest('hex')===e.sha256,'skill evidence path or hash');
 assert(data.platforms.every(p=>p.runtime==='reference_only'),'public catalog has no account runtime');
